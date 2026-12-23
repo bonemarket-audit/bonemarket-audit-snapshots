@@ -1,0 +1,201 @@
+{
+  "payload_version": 3,
+  "snapshot_date": "2026-12-23",
+  "cutoff_utc": "2026-12-23T00:05:24Z",
+  "total_minted_cp": 833100,
+  "total_burned_cp": 61,
+  "total_user_wallets": 8,
+  "total_user_balance_cp": 34571,
+  "escrow_balance_cp": 4900,
+  "rebate_reserve_cp": 43,
+  "task_pool_balance_cp": 793517,
+  "operator_balance_cp": 8,
+  "daily_mint_count": 0,
+  "daily_mint_total_cp": 0,
+  "daily_mint_cap_cp": 50000000,
+  "merkle_root_sha256": "27b2040c86c74b081c5db5f36331e9e2130f0a7f33792fff5d65440dba0e6380",
+  "shard_heads": [
+    {
+      "shard_id": 0,
+      "last_tx_seq": 0,
+      "last_chain_hash": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "shard_id": 1,
+      "last_tx_seq": 1,
+      "last_chain_hash": "0711d186de26454035658eb4f099eff0e0dab4520c35c75f4eb4ea9d81affe68"
+    },
+    {
+      "shard_id": 2,
+      "last_tx_seq": 3,
+      "last_chain_hash": "27ad6bb14fd73ae8e161544936884b8bb804b7baac39670bdb4c322e0af93a61"
+    },
+    {
+      "shard_id": 3,
+      "last_tx_seq": 3,
+      "last_chain_hash": "a480195f848dad7562bdc70cb21879c2a1ce98f3484428d4905549f8a0ab8824"
+    },
+    {
+      "shard_id": 4,
+      "last_tx_seq": 3,
+      "last_chain_hash": "37bf8873ed724e2a639f17eba6ca3d159433cc925d0905609e42cfd55968f559"
+    },
+    {
+      "shard_id": 5,
+      "last_tx_seq": 2,
+      "last_chain_hash": "2c08ff6f8a95b12e8b49ed1d2704f8326ee59d292da2e54478124c60826082d6"
+    },
+    {
+      "shard_id": 6,
+      "last_tx_seq": 0,
+      "last_chain_hash": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "shard_id": 7,
+      "last_tx_seq": 0,
+      "last_chain_hash": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "shard_id": 8,
+      "last_tx_seq": 2,
+      "last_chain_hash": "b85b292ef3f4f6763fdd6a1183ca7204510ffe7528a27f3fb4ebecc97cbcf70e"
+    },
+    {
+      "shard_id": 9,
+      "last_tx_seq": 7,
+      "last_chain_hash": "cd800aa78c03200edaf32d8cc4805cbaa75eb26e924b1c655ebf3d47a0cf986e"
+    },
+    {
+      "shard_id": 10,
+      "last_tx_seq": 0,
+      "last_chain_hash": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "shard_id": 11,
+      "last_tx_seq": 2,
+      "last_chain_hash": "25d239bb8b80768a5fdc8a0bea5db9e3609a1687a1d539c4a32ff7875d7f6e23"
+    },
+    {
+      "shard_id": 12,
+      "last_tx_seq": 0,
+      "last_chain_hash": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "shard_id": 13,
+      "last_tx_seq": 6,
+      "last_chain_hash": "ff3e48bbc3a4c934b07922fc2e58253e2e15a9343d5ac1a6b39a6c0f7bdac2a9"
+    },
+    {
+      "shard_id": 14,
+      "last_tx_seq": 0,
+      "last_chain_hash": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "shard_id": 15,
+      "last_tx_seq": 3,
+      "last_chain_hash": "0d5a3c2cf12fbd98e975b073c92038be386185d1683ebe7d4f612708604e2fde"
+    }
+  ],
+  "snapshot_sha256": "0a4714fb83e06a4c9f6510c59250b110266b6f4ae82e3e4bf87d711306b398c5",
+  "canonical_payload": {
+    "cutoff_utc": "2026-12-23T00:05:24Z",
+    "shard_heads": [
+      {
+        "shard_id": 0,
+        "last_tx_seq": 0,
+        "last_chain_hash": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "shard_id": 1,
+        "last_tx_seq": 1,
+        "last_chain_hash": "0711d186de26454035658eb4f099eff0e0dab4520c35c75f4eb4ea9d81affe68"
+      },
+      {
+        "shard_id": 2,
+        "last_tx_seq": 3,
+        "last_chain_hash": "27ad6bb14fd73ae8e161544936884b8bb804b7baac39670bdb4c322e0af93a61"
+      },
+      {
+        "shard_id": 3,
+        "last_tx_seq": 3,
+        "last_chain_hash": "a480195f848dad7562bdc70cb21879c2a1ce98f3484428d4905549f8a0ab8824"
+      },
+      {
+        "shard_id": 4,
+        "last_tx_seq": 3,
+        "last_chain_hash": "37bf8873ed724e2a639f17eba6ca3d159433cc925d0905609e42cfd55968f559"
+      },
+      {
+        "shard_id": 5,
+        "last_tx_seq": 2,
+        "last_chain_hash": "2c08ff6f8a95b12e8b49ed1d2704f8326ee59d292da2e54478124c60826082d6"
+      },
+      {
+        "shard_id": 6,
+        "last_tx_seq": 0,
+        "last_chain_hash": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "shard_id": 7,
+        "last_tx_seq": 0,
+        "last_chain_hash": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "shard_id": 8,
+        "last_tx_seq": 2,
+        "last_chain_hash": "b85b292ef3f4f6763fdd6a1183ca7204510ffe7528a27f3fb4ebecc97cbcf70e"
+      },
+      {
+        "shard_id": 9,
+        "last_tx_seq": 7,
+        "last_chain_hash": "cd800aa78c03200edaf32d8cc4805cbaa75eb26e924b1c655ebf3d47a0cf986e"
+      },
+      {
+        "shard_id": 10,
+        "last_tx_seq": 0,
+        "last_chain_hash": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "shard_id": 11,
+        "last_tx_seq": 2,
+        "last_chain_hash": "25d239bb8b80768a5fdc8a0bea5db9e3609a1687a1d539c4a32ff7875d7f6e23"
+      },
+      {
+        "shard_id": 12,
+        "last_tx_seq": 0,
+        "last_chain_hash": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "shard_id": 13,
+        "last_tx_seq": 6,
+        "last_chain_hash": "ff3e48bbc3a4c934b07922fc2e58253e2e15a9343d5ac1a6b39a6c0f7bdac2a9"
+      },
+      {
+        "shard_id": 14,
+        "last_tx_seq": 0,
+        "last_chain_hash": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "shard_id": 15,
+        "last_tx_seq": 3,
+        "last_chain_hash": "0d5a3c2cf12fbd98e975b073c92038be386185d1683ebe7d4f612708604e2fde"
+      }
+    ],
+    "snapshot_date": "2026-12-23",
+    "payload_version": 3,
+    "total_burned_cp": 61,
+    "total_minted_cp": 833100,
+    "daily_mint_count": 0,
+    "daily_mint_cap_cp": 50000000,
+    "escrow_balance_cp": 4900,
+    "rebate_reserve_cp": 43,
+    "merkle_root_sha256": "27b2040c86c74b081c5db5f36331e9e2130f0a7f33792fff5d65440dba0e6380",
+    "total_user_wallets": 8,
+    "daily_mint_total_cp": 0,
+    "operator_balance_cp": 8,
+    "task_pool_balance_cp": 793517,
+    "total_user_balance_cp": 34571
+  },
+  "publication_status": "SEALED",
+  "created_at": "2026-12-23T05:35:24+05:30"
+}
